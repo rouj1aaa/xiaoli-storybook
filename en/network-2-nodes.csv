@@ -1,0 +1,11 @@
+﻿Id,Label,Full option,Category,Selection rate (%),Degree centrality (%),Weighted degree share (%),x,y
+1001,Housework,"Cooking, dishes, cleaning and laundry",Everyday work,68.75,100.0,13.866,-90.38,164.75
+1002,Household shopping,Household shopping,Everyday work,78.125,100.0,15.266,139.45000000000005,-53.610000000000014
+1003,Childcare,Daily care for children,Everyday work,59.375,100.0,13.305,227.76,262.36
+1004,Homework help,Helping children with schoolwork,Everyday work,43.75,100.0,8.964,-70.78999999999996,490.0
+1005,School planning,Organizing children’s education and activities,Planning and coordination,46.875,100.0,10.504,-409.01,121.93
+1006,Elder care,Elder care,Everyday work,25.0,100.0,6.162,-490.0,-267.74
+1007,Family finances,Managing household finances,Planning and coordination,46.875,100.0,9.804,-170.79000000000002,-154.75
+1008,Mental load,"Remembering, planning and organizing family matters",Planning and coordination,28.125,100.0,7.283,-121.47000000000003,-490.0
+1009,Family wellness,Keeping track of family members’ feelings and health,Planning and coordination,40.625,100.0,9.244,217.64999999999998,-369.92999999999995
+1010,Relationships,Managing relationships within the family,Planning and coordination,21.875,100.0,5.602,490.0,-62.07000000000005

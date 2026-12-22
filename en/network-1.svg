@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg contentScriptType="text/ecmascript" width="7817.649414"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-3690.55957 -3004.016357 7817.649414 6469.692383"
+     height="6469.692383" preserveAspectRatio="xMidYMid meet"
+     xmlns="http://www.w3.org/2000/svg" version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="24.0"
+              d="M 1007.214478,982.241699 L 1596.196777,-288.192017"
+              class="id_801 id_802" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="24.0"
+              d="M 1540.029785,-360.171509 L -1573.089966,233.910263"
+              class="id_802 id_807" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="22.0002"
+              d="M -1573.909424,230.085785 L -114.177086,-117.210678"
+              class="id_807 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="19.999802"
+              d="M 1539.297241,-364.531769 L 37.837692,-146.282425"
+              class="id_802 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="16.0002"
+              d="M 1579.450195,-459.797424 L 779.290100,-1560.309082"
+              class="id_802 id_803" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="16.0002"
+              d="M 1543.645874,-411.299805 L -1043.840210,-1296.939697"
+              class="id_802 id_806" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="16.0002"
+              d="M 673.307434,-1603.901855 L -1041.541992,-1324.216675"
+              class="id_803 id_806" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="16.0002"
+              d="M -1608.392334,321.236450 L -788.434875,1484.754639"
+              class="id_807 id_808" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M 970.309448,975.805298 L 745.685303,-1547.709106"
+              class="id_801 id_803" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M 907.376282,1026.989136 L -1575.277710,275.381073"
+              class="id_801 id_807" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M 929.534912,992.999084 L 11.634277,-76.361794"
+              class="id_801 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M 1573.111938,-454.785309 L -364.419067,-2711.254639"
+              class="id_802 id_804" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M 686.600952,-1573.426025 L -1589.851318,196.852173"
+              class="id_803 id_807" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M 708.385681,-1555.184570 L -2.748112,-203.691010"
+              class="id_803 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M -1116.065552,-1262.198730 L -1629.116577,168.398071"
+              class="id_806 id_807" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.999801"
+              d="M -1059.507568,-1273.272827 L -90.536209,-192.808197"
+              class="id_806 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M 928.935669,993.519165 L -1059.960938,-1272.870728"
+              class="id_801 id_806" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M 1559.958618,-316.712402 L -720.000183,1494.592773"
+              class="id_802 id_808" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M 692.105530,-1662.281128 L -361.260132,-2714.184326"
+              class="id_803 id_804" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M 710.732605,-1554.007568 L -737.735779,1480.472168"
+              class="id_803 id_808" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M -393.362915,-2698.208252 L -49.432724,-211.871094"
+              class="id_804 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M -2805.429199,-920.384644 L -1719.274048,188.127380"
+              class="id_805 id_807" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M -1090.432373,-1259.289185 L -765.370300,1475.912354"
+              class="id_806 id_808" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="12.0"
+              d="M -739.386841,1479.720215 L -69.647545,-64.076950"
+              class="id_808 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="10.0002"
+              d="M 952.044006,979.855835 L -381.902496,-2701.043945"
+              class="id_801 id_804" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="10.0002"
+              d="M 912.558716,1014.327881 L -2797.242432,-931.396057"
+              class="id_801 id_805" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="10.0002"
+              d="M 1539.067017,-391.617493 L -2792.556152,-946.271912"
+              class="id_802 id_805" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="10.0002"
+              d="M -425.573486,-2703.292236 L -1072.571167,-1365.808960"
+              class="id_804 id_806" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="7.9998"
+              d="M 673.557007,-1602.469238 L -2792.937500,-959.904907"
+              class="id_803 id_805" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="7.9998"
+              d="M -422.795593,-2702.040283 L -1624.900146,170.035263"
+              class="id_804 id_807" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="7.9998"
+              d="M -405.766968,-2697.873535 L -755.226074,1475.736084"
+              class="id_804 id_808" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="7.9998"
+              d="M -2793.130371,-960.883911 L -1152.147583,-1303.655640"
+              class="id_805 id_806" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="7.9998"
+              d="M -2793.965576,-939.516724 L -113.176331,-156.848846"
+              class="id_805 id_809" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="6.0"
+              d="M -446.299561,-2720.472900 L -2800.845947,-978.092224"
+              class="id_804 id_805" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="6.0"
+              d="M -2807.963379,-918.087341 L -791.774841,1487.324097"
+              class="id_805 id_808" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="6.0"
+              d="M -30.953888,-58.078163 L 302.744720,3211.621582"
+              class="id_809 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="6.0"
+              d="M 33.286728,-106.834900 L 3129.538574,1108.596313"
+              class="id_809 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="4.0002003"
+              d="M 906.866394,1067.220093 L -710.878235,1512.551147"
+              class="id_801 id_808" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="4.0002003"
+              d="M 1709.110596,-308.348785 L 3130.427734,1107.235229"
+              class="id_802 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="4.0002003"
+              d="M -1610.507446,322.680817 L 300.944000,3212.264648"
+              class="id_807 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="4.0002003"
+              d="M -1572.915894,265.549622 L 3129.324951,1109.351440"
+              class="id_807 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="4.0002003"
+              d="M -709.357239,1520.566772 L 3129.284668,1110.482910"
+              class="id_808 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M 955.229858,1117.189697 L 304.337860,3211.781006"
+              class="id_801 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M 1603.438599,-285.173889 L 304.543579,3211.851074"
+              class="id_802 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M 784.127808,-1564.179077 L 3130.622070,1107.052734"
+              class="id_803 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M -394.480682,-2698.064941 L 302.682220,3211.628418"
+              class="id_804 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M -363.098236,-2712.425293 L 3130.562256,1107.106445"
+              class="id_804 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M -2809.756836,-916.661865 L 300.744080,3212.406006"
+              class="id_805 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M -1080.459229,-1261.404541 L 301.969788,3211.779053"
+              class="id_806 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M -1048.260742,-1287.176636 L 3129.791748,1108.068604"
+              class="id_806 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M -732.621155,1568.542847 L 301.021454,3212.214844"
+              class="id_808 id_810" stroke-opacity="0.44705883" stroke="#2055a9"/>
+        <path fill="none" stroke-width="1.9998001"
+              d="M 306.360107,3213.213135 L 3130.052734,1112.445557"
+              class="id_810 id_811" stroke-opacity="0.44705883" stroke="#2055a9"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#2055a9" r="92.0" cx="1638.2572"
+                class="id_802" cy="-378.9164" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="16.0"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="79.951256" cx="-1658.4531"
+                class="id_807" cy="250.20024" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="13.904567"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="71.26498" cx="-38.818634"
+                class="id_809" cy="-135.1398" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="12.3939085"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="66.66963" cx="976.7345"
+                class="id_801" cy="1047.9869" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="11.594719"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="61.90619" cx="739.7193"
+                class="id_803" cy="-1614.7334" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="10.766294"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="51.762833" cx="-401.0724"
+                class="id_804" cy="-2753.9414" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="9.002232"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="51.762833" cx="-1097.0723"
+                class="id_806" cy="-1315.1599" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="9.002232"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="46.3269" cx="-759.4277"
+                class="id_808" cy="1525.9158" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="8.056852"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="40.554714" cx="-2836.2803"
+                class="id_805" cy="-951.87067" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="7.052994"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="3.68" cx="303.15085"
+                class="id_810" cy="3215.6008" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="0.64"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="3.68" cx="3133.262"
+                class="id_811" cy="1110.058" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="0.64"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke-linecap="round" x="1638.2572" font-size="91" y="-333.5074"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_802" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Sleep and fatigue
+        </text>
+        <text stroke-linecap="round" x="-1658.4531" font-size="91" y="295.60928"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_807" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Less free time
+        </text>
+        <text stroke-linecap="round" x="-38.818634" font-size="91" y="-89.73076"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_809" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Schooling pressure
+        </text>
+        <text stroke-linecap="round" x="976.7345" font-size="91" y="1093.396"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_801" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Physical strain
+        </text>
+        <text stroke-linecap="round" x="739.7193" font-size="91" y="-1569.3243"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_803" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Low mood
+        </text>
+        <text stroke-linecap="round" x="-401.0724" font-size="91" y="-2708.5325"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_804" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Career break
+        </text>
+        <text stroke-linecap="round" x="-1097.0723" font-size="91"
+              y="-1269.7509" fill="none" stroke-linejoin="round"
+              style="text-anchor: middle;" font-family="sans-serif"
+              class="id_806" stroke="#ffffff" stroke-opacity="1.0"
+              stroke-width="17.0625">
+            Unequal chores
+        </text>
+        <text stroke-linecap="round" x="-759.4277" font-size="91" y="1571.3248"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_808" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Little understanding
+        </text>
+        <text stroke-linecap="round" x="-2836.2803" font-size="91" y="-906.4616"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_805" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Money strain
+        </text>
+        <text stroke-linecap="round" x="303.15085" font-size="91" y="3261.0098"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_810" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Dual care
+        </text>
+        <text stroke-linecap="round" x="3133.262" font-size="91" y="1155.467"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_811" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="17.0625">
+            Motherhood norms
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="91" x="1638.2572" y="-333.5074" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_802">
+            Sleep and fatigue
+        </text>
+        <text font-size="91" x="-1658.4531" y="295.60928" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_807">
+            Less free time
+        </text>
+        <text font-size="91" x="-38.818634" y="-89.73076" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_809">
+            Schooling pressure
+        </text>
+        <text font-size="91" x="976.7345" y="1093.396" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_801">
+            Physical strain
+        </text>
+        <text font-size="91" x="739.7193" y="-1569.3243" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_803">
+            Low mood
+        </text>
+        <text font-size="91" x="-401.0724" y="-2708.5325" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_804">
+            Career break
+        </text>
+        <text font-size="91" x="-1097.0723" y="-1269.7509" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_806">
+            Unequal chores
+        </text>
+        <text font-size="91" x="-759.4277" y="1571.3248" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_808">
+            Little understanding
+        </text>
+        <text font-size="91" x="-2836.2803" y="-906.4616" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_805">
+            Money strain
+        </text>
+        <text font-size="91" x="303.15085" y="3261.0098" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_810">
+            Dual care
+        </text>
+        <text font-size="91" x="3133.262" y="1155.467" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_811">
+            Motherhood norms
+        </text>
+    </g>
+</svg>

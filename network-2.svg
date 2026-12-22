@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg contentScriptType="text/ecmascript" width="7468.174316"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-3545.497803 -3827.909668 7468.174316 7167.924805"
+     height="7167.924805" preserveAspectRatio="xMidYMid meet"
+     xmlns="http://www.w3.org/2000/svg" version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="39.375"
+              d="M -362.122101,-1303.093750 L 1063.523804,51.403442"
+              class="id_1001 id_1002" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="33.75"
+              d="M 1162.937744,23.972778 L 1716.126953,-1955.318237"
+              class="id_1002 id_1003" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="31.875002"
+              d="M -341.936951,-1388.893311 L 1665.408569,-2004.776123"
+              class="id_1001 id_1003" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="24.375002"
+              d="M 1099.949341,27.014198 L -274.793396,-3527.608643"
+              class="id_1002 id_1004" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="24.375002"
+              d="M 1040.779663,89.799225 L -2538.748535,-1055.863892"
+              class="id_1002 id_1005" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="22.5"
+              d="M 1040.945068,151.277039 L -920.358032,790.673035"
+              class="id_1002 id_1007" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="22.5"
+              d="M 1677.282837,-2071.209229 L -253.631226,-3543.503174"
+              class="id_1003 id_1004" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="22.5"
+              d="M 1663.893311,-2010.532837 L -2537.443848,-1083.991577"
+              class="id_1003 id_1005" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="20.625"
+              d="M -420.204895,-1450.473145 L -295.290009,-3524.417969"
+              class="id_1001 id_1004" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="20.625"
+              d="M 1160.019653,217.359421 L 1656.963745,2227.504395"
+              class="id_1002 id_1009" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="18.75"
+              d="M -512.041992,-1351.632080 L -2536.656982,-1079.548462"
+              class="id_1001 id_1005" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="18.75"
+              d="M -446.779449,-1278.546997 L -958.570251,754.995728"
+              class="id_1001 id_1007" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="18.75"
+              d="M -381.846680,-1287.568604 L 1645.783691,2232.002441"
+              class="id_1001 id_1009" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="18.75"
+              d="M 1684.989990,-1973.046509 L -934.412231,768.338013"
+              class="id_1003 id_1007" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="16.875"
+              d="M 1734.822876,-1952.602173 L 1668.005127,2226.249268"
+              class="id_1003 id_1009" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="16.875"
+              d="M -325.316406,-3537.171631 L -2553.661133,-1112.161743"
+              class="id_1004 id_1005" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="16.875"
+              d="M -2554.966797,-1031.369995 L -1007.047974,766.456177"
+              class="id_1005 id_1007" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="15.000001"
+              d="M 1084.703003,206.110474 L -627.205505,3069.286133"
+              class="id_1002 id_1008" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M -484.745850,-1299.102905 L -3132.711426,1566.666016"
+              class="id_1001 id_1006" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M -429.600952,-1276.003296 L -635.808411,3066.689453"
+              class="id_1001 id_1008" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M 1041.348511,152.488007 L -3129.635742,1571.397705"
+              class="id_1002 id_1006" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M 1704.913208,-1959.456787 L -628.907471,3068.385498"
+              class="id_1003 id_1008" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M -299.826599,-3524.905273 L -963.479858,753.999390"
+              class="id_1004 id_1007" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M -2547.712402,-1038.961182 L 1633.385132,2242.745850"
+              class="id_1005 id_1009" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M -924.467712,833.634827 L 1629.584351,2248.475830"
+              class="id_1007 id_1009" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="13.125001"
+              d="M -619.272339,3078.974854 L 1626.655151,2283.773682"
+              class="id_1008 id_1009" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="11.25"
+              d="M -344.087524,-1331.467651 L 3513.950928,176.303650"
+              class="id_1001 id_1010" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="11.25"
+              d="M 1235.991211,122.694611 L 3513.677734,177.663147"
+              class="id_1002 id_1010" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="11.25"
+              d="M -2567.251465,-1023.407898 L -644.539978,3068.422119"
+              class="id_1005 id_1008" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="11.25"
+              d="M -963.897278,860.929138 L -639.372986,3066.865234"
+              class="id_1007 id_1008" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="11.25"
+              d="M 1695.895630,2237.071045 L 3515.026123,180.755585"
+              class="id_1009 id_1010" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="9.375"
+              d="M 1676.604126,-1982.566528 L -3131.268555,1568.276611"
+              class="id_1003 id_1006" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="9.375"
+              d="M 1782.423096,-1969.007568 L 3515.162109,174.648834"
+              class="id_1003 id_1010" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="9.375"
+              d="M -276.873138,-3526.858154 L 1653.598633,2228.482910"
+              class="id_1004 id_1009" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="9.375"
+              d="M -2601.250732,-1019.405762 L -3138.163086,1563.859497"
+              class="id_1005 id_1006" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="9.375"
+              d="M -3129.681885,1571.264404 L -1022.740479,825.475586"
+              class="id_1006 id_1007" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="9.375"
+              d="M -3130.672852,1581.018311 L -652.501892,3075.600342"
+              class="id_1006 id_1008" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="7.5000005"
+              d="M -2537.273193,-1061.504395 L 3513.757813,176.957611"
+              class="id_1005 id_1010" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="7.5000005"
+              d="M -3129.142090,1576.732788 L 1624.624634,2263.212646"
+              class="id_1006 id_1009" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="7.5000005"
+              d="M -3129.269043,1572.736328 L 3513.761719,178.581238"
+              class="id_1006 id_1010" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="7.5000005"
+              d="M -918.219238,799.922302 L 3513.715332,178.315247"
+              class="id_1007 id_1010" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="5.625"
+              d="M -294.877167,-3524.394775 L -635.730530,3066.693115"
+              class="id_1004 id_1008" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+        <path fill="none" stroke-width="5.625"
+              d="M -621.551025,3074.548828 L 3514.399414,180.053146"
+              class="id_1008 id_1010" stroke-opacity="0.44705883"
+              stroke="#146e57"/>
+        <path fill="none" stroke-width="3.7500002"
+              d="M -315.939423,-3530.416992 L -3134.943604,1565.053467"
+              class="id_1004 id_1006" stroke-opacity="0.44705883"
+              stroke="#2055a9"/>
+        <path fill="none" stroke-width="3.7500002"
+              d="M -257.653442,-3538.865967 L 3514.825928,174.953476"
+              class="id_1004 id_1010" stroke-opacity="0.44705883"
+              stroke="#1a6180"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#2055a9" r="92.0" cx="1136.0204"
+                class="id_1002" cy="120.28196" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="16.0"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="80.37401" cx="-425.4573"
+                class="id_1001" cy="-1363.2681" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="13.978088"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="67.93546" cx="1736.0034"
+                class="id_1003" cy="-2026.4357" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="11.814863"/>
+        <circle fill-opacity="1.0" fill="#146e57" r="49.746418" cx="-2590.2473"
+                class="id_1005" cy="-1072.3466" stroke="#0a372b"
+                stroke-opacity="1.0" stroke-width="8.65155"/>
+        <circle fill-opacity="1.0" fill="#146e57" r="49.746418" cx="-971.76733"
+                class="id_1007" cy="807.43274" stroke="#0a372b"
+                stroke-opacity="1.0" stroke-width="8.65155"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="44.808495" cx="-292.3618"
+                class="id_1004" cy="-3573.0347" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="7.7927814"/>
+        <circle fill-opacity="1.0" fill="#146e57" r="39.68305" cx="1667.3156"
+                class="id_1009" cy="2269.3774" stroke="#0a372b"
+                stroke-opacity="1.0" stroke-width="6.9013996"/>
+        <circle fill-opacity="1.0" fill="#146e57" r="16.993626" cx="-636.6845"
+                class="id_1008" cy="3085.14" stroke="#0a372b"
+                stroke-opacity="1.0" stroke-width="2.955413"/>
+        <circle fill-opacity="1.0" fill="#2055a9" r="10.555574" cx="-3140.4978"
+                class="id_1006" cy="1575.0929" stroke="#102a54"
+                stroke-opacity="1.0" stroke-width="1.835752"/>
+        <circle fill-opacity="1.0" fill="#146e57" r="3.68" cx="3517.6765"
+                class="id_1010" cy="177.75966" stroke="#0a372b"
+                stroke-opacity="1.0" stroke-width="0.64"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke-linecap="round" x="1136.0204" font-size="115" y="177.66696"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_1002" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="21.5625">
+            家庭采购
+        </text>
+        <text stroke-linecap="round" x="-425.4573" font-size="115" y="-1305.883"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_1001" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="21.5625">
+            家务清洁
+        </text>
+        <text stroke-linecap="round" x="1736.0034" font-size="115"
+              y="-1969.0507" fill="none" stroke-linejoin="round"
+              style="text-anchor: middle;" font-family="sans-serif"
+              class="id_1003" stroke="#ffffff" stroke-opacity="1.0"
+              stroke-width="21.5625">
+            照顾孩子
+        </text>
+        <text stroke-linecap="round" x="-2590.2473" font-size="115"
+              y="-1014.96155" fill="none" stroke-linejoin="round"
+              style="text-anchor: middle;" font-family="sans-serif"
+              class="id_1005" stroke="#ffffff" stroke-opacity="1.0"
+              stroke-width="21.5625">
+            安排教育
+        </text>
+        <text stroke-linecap="round" x="-971.76733" font-size="115"
+              y="864.81775" fill="none" stroke-linejoin="round"
+              style="text-anchor: middle;" font-family="sans-serif"
+              class="id_1007" stroke="#ffffff" stroke-opacity="1.0"
+              stroke-width="21.5625">
+            管理财务
+        </text>
+        <text stroke-linecap="round" x="-292.3618" font-size="115"
+              y="-3515.6497" fill="none" stroke-linejoin="round"
+              style="text-anchor: middle;" font-family="sans-serif"
+              class="id_1004" stroke="#ffffff" stroke-opacity="1.0"
+              stroke-width="21.5625">
+            辅导学习
+        </text>
+        <text stroke-linecap="round" x="1667.3156" font-size="115" y="2326.7625"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_1009" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="21.5625">
+            情绪健康
+        </text>
+        <text stroke-linecap="round" x="-636.6845" font-size="115" y="3142.525"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_1008" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="21.5625">
+            记忆规划
+        </text>
+        <text stroke-linecap="round" x="-3140.4978" font-size="115"
+              y="1632.4779" fill="none" stroke-linejoin="round"
+              style="text-anchor: middle;" font-family="sans-serif"
+              class="id_1006" stroke="#ffffff" stroke-opacity="1.0"
+              stroke-width="21.5625">
+            照顾老人
+        </text>
+        <text stroke-linecap="round" x="3517.6765" font-size="115" y="235.14465"
+              fill="none" stroke-linejoin="round" style="text-anchor: middle;"
+              font-family="sans-serif" class="id_1010" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="21.5625">
+            协调关系
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="115" x="1136.0204" y="177.66696" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1002">
+            家庭采购
+        </text>
+        <text font-size="115" x="-425.4573" y="-1305.883" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1001">
+            家务清洁
+        </text>
+        <text font-size="115" x="1736.0034" y="-1969.0507" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1003">
+            照顾孩子
+        </text>
+        <text font-size="115" x="-2590.2473" y="-1014.96155" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1005">
+            安排教育
+        </text>
+        <text font-size="115" x="-971.76733" y="864.81775" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1007">
+            管理财务
+        </text>
+        <text font-size="115" x="-292.3618" y="-3515.6497" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1004">
+            辅导学习
+        </text>
+        <text font-size="115" x="1667.3156" y="2326.7625" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1009">
+            情绪健康
+        </text>
+        <text font-size="115" x="-636.6845" y="3142.525" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1008">
+            记忆规划
+        </text>
+        <text font-size="115" x="-3140.4978" y="1632.4779" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1006">
+            照顾老人
+        </text>
+        <text font-size="115" x="3517.6765" y="235.14465" fill-opacity="1.0"
+              fill="#000000" font-family="sans-serif"
+              style="text-anchor: middle;" class="id_1010">
+            协调关系
+        </text>
+    </g>
+</svg>

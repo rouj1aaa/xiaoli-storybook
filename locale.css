@@ -1,0 +1,87 @@
+/* Keep the crayon lettering in the Chinese edition. */
+@font-face{font-family:Caveat;src:url(media/caveat-bold.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(media/nunito.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(media/nunito-bold.woff) format('woff');font-weight:700;font-display:swap}
+.cover .language,header .language{
+ display:inline-flex;align-items:center;justify-content:center;min-height:38px;
+ padding:.3em .9em;border-radius:22px;background:#fff8de;color:#133a74;
+ box-shadow:0 2px #67360c54;font-weight:700;font-size:.95rem;
+}
+.cover .language{position:absolute;z-index:2;top:clamp(12px,2.8vw,30px);right:3%}
+.language[lang="en"]{font-family:Nunito,sans-serif}
+.language[lang="zh-CN"]{font-family:Joy,sans-serif}
+.navstrip .language{padding:.22em .64em;border-radius:24px;font-size:1rem}
+.navstrip .language:hover,.cover .language:hover,header .language:hover{background:#ffe591}
+.navstrip button[onclick="settings()"]{border-radius:50%;padding:.3em}
+.pearl{
+ position:absolute;width:1.28%;height:1.46%;transform:translate(-50%,-15%);
+ border-radius:48% 52% 55% 45%;
+ background:radial-gradient(at 31% 30%,#fff5e6 5%,#fae2b9 55%,#bd8f62 100%);
+ box-shadow:0 0 0 .4px #9c6b44,0 1px 1px #68462c6b;pointer-events:none
+}
+.pearl::before{content:'';position:absolute;width:39%;height:45%;border-left:1px solid #976440;border-radius:55%;top:-28%;left:39%}
+.index{background:#fbf2dc}.indexart{border-radius:2px}
+.grid{border-collapse:separate}.grid th{overflow-wrap:break-word}.scrollgrid{width:100%}
+#net{align-items:start}.map{align-self:start}
+.geo img{background:#fffdf6;border-radius:8px}
+.connections button{gap:.55em;text-align:left}
+.connections b{display:block;margin-bottom:.3em}
+.node:focus-visible{outline-offset:2px}
+html[lang="en"]{--serif:Caveat,Nunito,sans-serif;--sans:Nunito,sans-serif}
+html[lang="en"] body{font-family:Nunito,sans-serif}
+html[lang="en"] .playing,html[lang="en"] .cover .portal,html[lang="en"] .cover .tag{--serif:Caveat,Nunito,sans-serif;font-family:Nunito,sans-serif}
+html[lang="en"] .cover h1{
+ top:6%;width:90%;aspect-ratio:auto;text-align:center;
+ color:#112f65;font-size:clamp(2.4rem,min(6.9vw,12svh),6.9rem);
+ font-weight:700;line-height:.94;text-shadow:0 2px #fff6dd;
+}
+html[lang="en"] .cover h1 span{color:#b33522}
+html[lang="en"] .cover .tag{top:calc(6% + clamp(5rem,min(15vw,24svh),14.5rem));font-size:clamp(1rem,1.5vw,1.25rem);letter-spacing:0}
+html[lang="en"] .portal span{font-size:clamp(1.32rem,2.85vw,2.45rem);font-weight:700;letter-spacing:0;padding-inline:.72em}
+html[lang="en"] .portal small{font-size:clamp(.8rem,1.21vw,1.05rem);letter-spacing:0}
+html[lang="en"] .navstrip button,html[lang="en"] .navstrip a{font-size:clamp(.84rem,1.14vw,1.12rem)}
+html[lang="en"] .speech h2,html[lang="en"] .sheet h2{font-weight:700;font-size:clamp(1.65rem,3vw,2.7rem)}
+html[lang="en"] .speech p,html[lang="en"] .sheet p{font-size:clamp(1rem,1.22vw,1.21rem)}
+html[lang="en"] .paint{font-size:clamp(.94rem,1.14vw,1.13rem);font-weight:700}
+html[lang="en"] .pin span{font:700 clamp(1.05rem,1.65vw,1.65rem)/1.15 var(--serif)}
+html[lang="en"] .tabs a{font-size:clamp(1.12rem,1.8vw,1.55rem);font-weight:700}
+html[lang="en"] .tabs{gap:clamp(.4rem,2.2vw,2rem);flex-wrap:wrap}
+html[lang="en"] .index h1{font-size:clamp(1.8rem,3.1vw,2.8rem)}
+html[lang="en"] .reader h2{font-size:clamp(1.62rem,2.52vw,2.24rem)}
+html[lang="en"] .node{font-size:clamp(.78rem,3.1cqw,.98rem)}
+html[lang="en"] .node span{white-space:normal;width:max-content;max-width:26cqw;overflow-wrap:break-word;line-height:1.08;text-align:center}
+html[lang="en"] .node.west span{text-align:right}
+html[lang="en"] .node.east span{text-align:left}
+html[lang="en"] #net{grid-template-columns:minmax(0,1fr) minmax(178px,27%)}
+@media(max-aspect-ratio:1/1){
+ html[lang="en"] .cover h1{top:13.5%;font-size:clamp(2.3rem,10.9vw,5.5rem)}
+ html[lang="en"] .cover .tag{top:calc(13.5% + clamp(4.6rem,24vw,11.25rem));padding:0 6%;line-height:1.25}
+ html[lang="en"] .portal span{font-size:clamp(1.16rem,5.15vw,2.15rem);padding:.5em .54em;gap:.24em;white-space:normal;text-align:center}
+ html[lang="en"] .speech{overflow:auto;max-height:69%}
+ html[lang="en"] .speech .ribbon{position:static;display:inline-block;transform:none}
+ html[lang="en"] .speech .paint{font-size:.95rem}
+ html[lang="en"] .speech h2{font-size:1.77rem}
+}
+@media(max-width:520px){
+ header{gap:.25rem}header nav{gap:.65rem}header .language{min-height:32px;font-size:.85rem;padding:.18em .6em}
+ header .ico{display:none}
+ .navstrip .language{font-size:.81rem;min-width:auto;padding:.28em .47em}
+ html[lang="en"] .navstrip button,html[lang="en"] .navstrip a{font-size:.81rem;padding:.22em .4em;min-width:29px}
+ html[lang="en"] .node{font-size:3.25cqw}
+}
+@media(max-width:360px){
+ .navstrip button,.navstrip a{min-width:29px;font-size:.82rem}
+ html[lang="en"] .navstrip button,html[lang="en"] .navstrip a{min-width:24px;padding:.21em .3em;font-size:.75rem}
+ html[lang="en"] header{font-size:.77rem}
+}
+
+@media(max-aspect-ratio:1/1){
+ html[lang="en"] .speech .ribbon{position:relative;inset:auto;margin:0 auto .3rem}
+}
+@media(max-height:620px){
+ .speech .ribbon{position:relative;inset:auto}
+}
+@media(max-width:540px){
+ html[lang="en"] .node{font-size:3.62cqw}
+ html[lang="en"] .tabs a{padding-block:.35em}
+}

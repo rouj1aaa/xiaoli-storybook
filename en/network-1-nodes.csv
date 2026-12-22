@@ -1,0 +1,12 @@
+﻿Id,Label,Full option,Category,Selection rate (%),Degree centrality (%),Weighted degree share (%),x,y
+801,Physical strain,"Physical strain from pregnancy, childbirth and recovery",Challenges,43.333,90.0,10.277,135.97000000000003,-134.14999999999998
+802,Sleep and fatigue,Lack of sleep and long-term fatigue,Challenges,63.333,100.0,14.032,244.57000000000005,100.10000000000002
+803,Low mood,Low mood or anxiety,Challenges,40.0,90.0,10.672,97.05999999999995,302.98
+804,Career break,Career interruption or fewer opportunities,Challenges,33.333,100.0,8.3,-90.22000000000003,490.0
+805,Money strain,Financial strain or less financial independence,Challenges,26.667,90.0,6.917,-490.0,194.16000000000003
+806,Unequal chores,Unequal division of chores and childcare,Challenges,33.333,100.0,10.474,-204.48000000000002,253.8
+807,Less free time,Less personal time and space for interests,Challenges,53.333,100.0,13.043,-296.64,-3.17999999999995
+808,Little understanding,Lack of understanding from my partner or family,Challenges,30.0,100.0,8.696,-149.05,-212.61
+809,Schooling pressure,Pressure over children’s education,Challenges,46.667,100.0,12.648,-30.75,60.08000000000004
+810,Dual care,Caring for children and older adults at the same time,Challenges,10.0,90.0,2.372,25.389999999999986,-490.0
+811,Motherhood norms,Social expectations of mothers,Challenges,10.0,80.0,2.569,490.0,-144.34000000000003

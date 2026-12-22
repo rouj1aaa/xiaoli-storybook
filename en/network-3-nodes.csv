@@ -1,0 +1,24 @@
+﻿Id,Label,Full option,Category,Selection rate (%),Degree centrality (%),Weighted degree share (%),x,y
+801,Physical strain,"Physical strain from pregnancy, childbirth and recovery",Challenges,46.154,50.0,5.848,60.02999999999997,-277.57000000000005
+802,Sleep and fatigue,Lack of sleep and long-term fatigue,Challenges,65.385,50.0,8.041,150.27999999999997,-156.84000000000003
+803,Low mood,Low mood or anxiety,Challenges,42.308,50.0,5.994,126.72000000000003,-13.230000000000018
+804,Career break,Career interruption or fewer opportunities,Challenges,34.615,50.0,4.678,242.76999999999998,106.63999999999999
+805,Money strain,Financial strain or less financial independence,Challenges,26.923,50.0,3.509,196.61,266.79
+806,Unequal chores,Unequal division of chores and childcare,Challenges,30.769,45.455,4.825,-158.69,250.2
+807,Less free time,Less personal time and space for interests,Challenges,50.0,54.545,6.287,88.20000000000005,127.42000000000002
+808,Little understanding,Lack of understanding from my partner or family,Challenges,26.923,45.455,3.947,-273.19,143.77999999999997
+809,Schooling pressure,Pressure over children’s education,Challenges,38.462,50.0,5.556,-151.94,41.14999999999998
+810,Dual care,Caring for children and older adults at the same time,Challenges,3.846,18.182,0.585,152.01,-490.0
+811,Motherhood norms,Social expectations of mothers,Challenges,3.846,22.727,0.731,-490.0,157.07999999999998
+1601,More rest,More time to rest,Requested support,23.077,45.455,4.094,-285.9,-18.110000000000014
+1602,Fairer chores,A fairer division of chores,Requested support,26.923,45.455,5.556,-55.82000000000005,152.85000000000002
+1603,Childcare help,More childcare support,Requested support,30.769,45.455,6.579,30.309999999999945,268.12
+1604,Shared duties,Family members taking responsibility proactively,Requested support,23.077,45.455,4.24,-235.39999999999998,-171.25
+1605,Financial freedom,More financial independence,Requested support,23.077,40.909,3.07,-114.5,-100.03999999999996
+1606,Career growth,More opportunities for career development,Requested support,15.385,36.364,1.901,346.65,-207.64999999999998
+1607,Learning,Opportunities to learn,Requested support,30.769,45.455,5.409,19.389999999999986,-122.66999999999996
+1608,Health support,Support for physical health,Requested support,26.923,45.455,4.532,-86.87,-253.89
+1609,Emotional support,Emotional understanding and support,Requested support,46.154,50.0,8.626,-10.149999999999977,16.33000000000004
+1610,Respect choices,Respect for personal choices,Requested support,3.846,22.727,0.731,490.0,-52.26999999999998
+1611,Social time,More social and leisure activities,Requested support,30.769,45.455,4.678,274.30999999999995,-47.35000000000002
+1612,Public childcare,Better public childcare services,Requested support,3.846,18.182,0.585,248.91999999999996,490.0
