@@ -6,7 +6,8 @@
 .playing dialog h3{font-size:1.5rem}
 .playing small{font-size:1rem;line-height:1.5}
 .playing button:focus-visible{outline-color:#e97021}
-.world{width:100%;height:100dvh;min-height:450px;position:relative;isolation:isolate;overflow:hidden;background:var(--bg) center/cover;display:flex;align-items:center;justify-content:center}
+.world{width:100%;height:100dvh;min-height:450px;position:relative;isolation:isolate;overflow:hidden;background:#ecd9b9 center/cover;display:flex;align-items:center;justify-content:center}
+.world.illustrated{background-image:var(--bg)}
 .world video{position:absolute;inset:0;z-index:-1;height:100%;aspect-ratio:auto;border-radius:0;object-fit:cover}
 .navstrip{position:absolute;z-index:9;top:clamp(12px,2.8vh,32px);left:2.3%;right:2.3%;display:flex;justify-content:space-between;color:#173669;pointer-events:none}
 .navstrip>div,.navstrip button,.navstrip a,.again{display:flex;align-items:center;justify-content:center;gap:.42em}
@@ -52,7 +53,8 @@
 .pin:hover span,.pin:focus-visible span{--pigment:#ffdc50;transform:rotate(-4deg)}
 .dock{position:absolute;bottom:1.8%;display:flex;gap:.75em;justify-content:center;align-items:center;z-index:3}
 .dock #near{font-size:1.04rem}
-.doll{width:100%;aspect-ratio:1;background:url(media/looks.webp) no-repeat;background-size:300% 300%;position:relative;filter:drop-shadow(2px 4px 1px #4a240b33);pointer-events:none}
+.illustrated .doll{background-image:url(media/looks.webp)}
+.doll{width:100%;aspect-ratio:1;background-repeat:no-repeat;background-size:300% 300%;position:relative;filter:drop-shadow(2px 4px 1px #4a240b33);pointer-events:none}
 .accessory{position:absolute;width:11%;left:39%;top:8%}.a6{top:15%;width:4%;left:57%}.a7{left:57%;width:16%;top:38%}.a8{width:14%;left:37%;top:86%}
 #walker{width:clamp(98px,13vmin,200px);position:absolute;transform:translate(-50%,-91%);pointer-events:none;filter:drop-shadow(0 2px 2px #382c175c)}
 .model,.portrait{position:absolute;bottom:7%;left:25%;transform:translateX(-50%);width:min(54vw,72vh);pointer-events:none}
@@ -128,7 +130,8 @@
 @media(max-aspect-ratio:1/1){
  .world.village{background:#efe9b8}
  .panorama{overflow-x:auto;overscroll-behavior-x:contain;touch-action:pan-x}
- .village .land{width:max(100%,125dvh);background:var(--bg) center/100% 100%}
+ .village .land{width:max(100%,125dvh);background-position:center;background-size:100% 100%}
+ .village.illustrated .land{background-image:var(--bg)}
  .village .pin{width:18%}
  .village .dock{width:100%;align-items:center;gap:1.5vw}
  .village .dock .paint{padding:.46em .77em}

@@ -1,35 +1,81 @@
 const tr=(zh,en)=>english?en:zh
 function journalLinks(){return [['wishes',tr('愿望清单','Wishes')],['actions',tr('现实行动','Real life')],['diary',tr('日记本','Diary')]]}
 function bookmarks(){return journalLinks().map(([id,t])=>'<a href="#'+id+'">'+t+'</a>').join('')}
-let stageEnd,stageToken=0
-function stopStage(){stageToken++;stageEnd?.();stageEnd=null;window.restartTake=null;stopSong()}
-const loadWorld=()=>import('./lane.js')
+let stageEnd,stageToken=0,stageKey,worldModule,worldLoading
+function stopStage(keepCanvas=false){
+ stageToken++;stageEnd?.(keepCanvas);stageEnd=null;stageKey=null;window.restartTake=null;stopSong()
+}
+function loadWorld(){
+ return worldLoading??=import('./lane.js?v=9').then(m=>worldModule=m)
+}
+// Keep the live canvas attached while changing just the controls and text.
+function scene(img,content,cls=''){
+ const kind=zone==='game'?storyPlace():zone
+ let el=app.querySelector('.world')
+ if(!el){
+  el=document.createElement('div')
+  app.replaceChildren(el)
+ }
+ el.className='world '+cls+(kind==='town'?'':' rendered')
+ el.style.setProperty('--bg',"url('media/"+img+".webp')")
+ for(const child of [...el.childNodes])if(kind==='town'||!child.classList?.contains('set3d'))child.remove()
+ el.insertAdjacentHTML('beforeend',hud()+content+'<div id="tip" role="status" hidden></div>')
+ if(kind!=='town')showStage(kind)
+ exploreShortcut()
+}
+function useIllustration(el){
+ el.classList.remove('rendered')
+ el.classList.add('illustrated')
+}
 async function showStage(kind){
- if(kind==='town')return
- stopStage()
- const ticket=stageToken,el=$('.world,.cover')
+ const el=$('.world,.cover')
  if(!el)return
- try{
-  const m=await loadWorld()
-  if(ticket!==stageToken||!el.isConnected)return
-  const host=document.createElement('div');host.className='set3d';el.prepend(host)
-  stageEnd=m.theatre(host,kind,{...g,look:local.trial??g.look,friend:local.friend,recipe:local.recipe||0,baked:local.baked,casting:local.casting,seed:g.plants[0]?.step,id:local.id})
-  el.classList.add('rendered')
+ const data={look:local.trial??g.look,hat:g.hat,sold:g.sold,friend:local.friend,recipe:local.recipe||0,casting:local.casting,seed:g.plants[0]?.step,id:local.id}
+ const key=JSON.stringify([kind,data])
+ let host=el.querySelector('.set3d')
+ if(stageEnd&&stageKey===key&&host?.querySelector('canvas')){
   if(kind==='shop')portraitRack()
- }catch(e){console.error(e);el.querySelector('.set3d')?.remove()}
+  return
+ }
+ stopStage(!!host)
+ const ticket=stageToken
+ try{
+  const m=worldModule||await loadWorld()
+  if(ticket!==stageToken||!el.isConnected)return
+  if(!host){host=document.createElement('div');host.className='set3d';el.prepend(host)}
+  stageEnd=m.theatre(host,kind,data)
+  stageKey=key
+  if(kind==='shop')portraitRack()
+ }catch(e){
+  if(ticket!==stageToken||!el.isConnected)return
+  console.error(e);host?.remove();useIllustration(el)
+ }
 }
 async function portraitRack(){
- const m=await loadWorld()
- if(zone!=='town'&&zone!=='shop')return
- document.querySelectorAll('.rack .doll,#walker .doll').forEach((d,i)=>{
- let src=m.portrait(zone==='shop'?i:g.look,g.hat);d.innerHTML='';d.style.background='url('+src+') center/contain no-repeat'
- })
- if(zone==='town'&&$('#land')){
-  const el=$('#land'),toggle=document.createElement('button')
+ const el=$('.world'),ticket=stageToken
+ if(!el)return
+ try{
+  const m=worldModule||await loadWorld()
+  if(ticket!==stageToken||!el.isConnected||!['town','shop'].includes(zone))return
+  el.querySelectorAll('.rack .doll,#walker .doll').forEach((d,i)=>{
+   const src=m.portrait(zone==='shop'?i:g.look,g.hat)
+   d.replaceChildren();d.style.background='url('+src+') center/contain no-repeat'
+  })
+  const land=el.querySelector('#land')
+  if(!land)return
+  const toggle=document.createElement('button')
   toggle.className='switch-drawing'
-  toggle.onclick=()=>{stopStage();if(!el.querySelector('canvas')&&toggle.dataset.view!=='3d'){stageEnd=m.miniature(el,points);toggle.dataset.view='3d';toggle.textContent=tr('手绘版','Illustrated')}
-   else{toggle.dataset.view='paper';toggle.textContent=tr('立体版','3D view')}}
-  $('.village').append(toggle);toggle.click()
+  toggle.onclick=()=>{
+   const paper=!!land.querySelector('canvas')
+   stopStage()
+   if(!paper)stageEnd=m.miniature(land,points)
+   el.classList.toggle('illustrated',paper)
+   toggle.textContent=paper?tr('立体版','3D view'):tr('手绘版','Illustrated')
+  }
+  el.append(toggle);toggle.click()
+ }catch(e){
+  console.error(e)
+  if(ticket===stageToken&&el.isConnected&&!el.querySelector('.set3d canvas'))useIllustration(el)
  }
 }
 async function memoryStage(i){

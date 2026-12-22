@@ -9,7 +9,8 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 .ico{width:1.28em;height:1.28em;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round;vertical-align:middle}
 h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);color:var(--blue);line-height:1.36}h1{font-size:clamp(1.85rem,3vw,2.8rem)}h2{font-size:clamp(1.4rem,2vw,2rem)}
 small,.hint{font-size:.91rem;color:#59616b}small{display:block}
-.cover{width:100%;height:100vh;height:100svh;min-height:480px;position:relative;background:url(media/cover.webp) center/100% 100% no-repeat;overflow:hidden;isolation:isolate}
+.cover{width:100%;height:100vh;height:100svh;min-height:480px;position:relative;background:#ecd9b9;overflow:hidden;isolation:isolate}
+.cover.illustrated{background:url(media/cover.webp) center/100% 100% no-repeat}
 .cover h1{position:absolute;width:min(54%,91vh);aspect-ratio:3;left:50%;top:6.3%;transform:translateX(-50%) rotate(-1.5deg)}
 .cover h1 img{position:absolute;width:100%;inset:0}
 .ink{filter:url(#blue);clip-path:polygon(0 0,100% 0,100% 45%,64% 45%,64% 100%,0 100%)}

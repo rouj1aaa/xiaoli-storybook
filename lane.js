@@ -646,6 +646,16 @@ function actor(p,role,x,z,look=0,hat=0){
  }
  p.add(a);a.position.set(x,.045,z);a.scale.setScalar(size);return a
 }
+// A thumbnail must never change the size or pixels of the visible canvas.
+let preview
+function previewRenderer(w,h){
+ if(!preview||preview.getContext().isContextLost()){
+  preview=new T.WebGLRenderer({antialias:true,alpha:true})
+  preview.shadowMap.enabled=true;preview.shadowMap.type=T.PCFSoftShadowMap
+ }
+ if(preview.domElement.width!==w||preview.domElement.height!==h)preview.setSize(w,h,false)
+ return preview
+}
 const thumbs=new Map()
 function portrait(i,hat){
  let k=i+'-'+hat
@@ -653,9 +663,9 @@ function portrait(i,hat){
  const s=new T.Scene(),c=new T.PerspectiveCamera(34,1,.05,24)
  actor(s,'xl',0,0,i,hat);put(s,new T.HemisphereLight(0xffffff,0xffd8b7,2.1));put(s,new T.DirectionalLight(0xfff0ce,2),3,5,5)
  c.position.set(.25,1.5,3.52);c.lookAt(0,1,0)
- const w=R.domElement.style.width,h=R.domElement.style.height
- R.setSize(152,152,false);R.render(s,c)
- let url=R.domElement.toDataURL();thumbs.set(k,url);resize();R.domElement.style.width=w;R.domElement.style.height=h;return url
+ const target=previewRenderer(240,240)
+ target.render(s,c)
+ const url=target.domElement.toDataURL();thumbs.set(k,url);return url
 }
 const prints=new Map()
 function framed(set,id,x,y,z,w){
@@ -933,7 +943,7 @@ function makeSet(kind,data){
  const camera=new T.PerspectiveCamera(38,1,.06,65)
  const plot=chapterNo>=0||theme==='store'||kind==='wish',cover=theme==='cover',solo=kind==='room',side=!plot&&!cover&&!solo
  const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches
- function draw(t,w,h,still=false,wide=false){
+ function draw(t,w,h,still=false,wide=false,renderer=R){
   const narrow=w/h<1.05||w<740
   let xRatio=side&&!narrow?.245:.5,yRatio=cover?(narrow?.549:.574):wide||solo?.51:plot||side&&narrow?(narrow?.257:.309):.52
   let dist=cover?(narrow?6.95:6.42):wide?6.41:plot?8.24:solo?6.38:side&&narrow?9.46:5.59
@@ -952,30 +962,49 @@ function makeSet(kind,data){
    for(let j of [1,2]){let arm=b.children[j];arm.rotation.x=-.17+.11*Math.sin(v+j*2.88);if(j===1&&(i===0||theme==='cafe'))arm.rotation.z=-.31-(.52+.244*Math.sin(t*6))*Math.pow(Math.max(0,Math.cos(t*.912+i)),4)}
    for(const e of h.children)if(e.isMesh&&e.position.z===.419)e.scale.y=t>0&&(t+i*.52)%4<.127?.009:.058
   })
-  moves.forEach(f=>f(t));R.render(scene,camera)
+  moves.forEach(f=>f(t));renderer.render(scene,camera)
  }
  return {draw,dispose(){scene.traverse(o=>{if(o.isInstancedMesh)o.dispose();if(o.shadow)o.shadow.dispose?.()})}}
 }
 function theatre(host,kind,data){
- const ctx=makeSet(kind,data);host.append(R.domElement)
- let start=performance.now(),frame,last=-100
+ const ctx=makeSet(kind,data)
+ if(R.domElement.parentNode!==host)host.append(R.domElement)
+ let start=performance.now(),frame,last=-Infinity
  window.restartTake=()=>start=performance.now()
+ function paint(now){
+  last=now
+  ctx.draw(Math.max(0,now-start)/1000,host.clientWidth||innerWidth,host.clientHeight||innerHeight,false,host.parentElement?.classList.contains('scenic'))
+ }
+ // Assigning canvas.width or height clears WebGL, even for identical dimensions.
+ const size=new T.Vector2()
  function refresh(){
   const w=host.clientWidth||innerWidth,h=host.clientHeight||innerHeight
-  R.setPixelRatio(Math.min(1.6,devicePixelRatio,Math.sqrt(2250000/(w*h))));R.setSize(w,h)
+  const ratio=Math.min(1.6,devicePixelRatio,Math.sqrt(2250000/(w*h)))
+  R.getSize(size)
+  if(size.x!==w||size.y!==h||R.getPixelRatio()!==ratio){
+   R.setDrawingBufferSize(w,h,ratio)
+   paint(performance.now())
+  }
  }
- const observe=new ResizeObserver(refresh);observe.observe(host);refresh()
  function loop(now){
-  if(now-last>32){last=now;ctx.draw((now-start)/1000,host.clientWidth||innerWidth,host.clientHeight||innerHeight,false,host.parentElement?.classList.contains('scenic'))}
+  if(now-last>32)paint(now)
   frame=requestAnimationFrame(loop)
  }
- loop(start)
- return ()=>{observe.disconnect();cancelAnimationFrame(frame);ctx.dispose();R.domElement.remove()}
+ refresh()
+ if(last===-Infinity)paint(start)
+ const observe=new ResizeObserver(refresh);observe.observe(host)
+ frame=requestAnimationFrame(loop)
+ return keepCanvas=>{
+  observe.disconnect();cancelAnimationFrame(frame);ctx.dispose()
+  if(!keepCanvas)R.domElement.remove()
+ }
 }
 function still(kind,data){
- const ctx=makeSet(kind,data)
- R.setSize(620,329,false);ctx.draw(1,620,329,true)
- const url=R.domElement.toDataURL('image/webp',.85);ctx.dispose();resize();return url
+ const target=previewRenderer(620,329),ctx=makeSet(kind,data)
+ try{
+  ctx.draw(1,620,329,true,false,target)
+  return target.domElement.toDataURL('image/webp',.85)
+ }finally{ctx.dispose()}
 }
 
 function miniature(host,spots){

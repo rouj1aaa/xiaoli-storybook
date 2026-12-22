@@ -6,7 +6,7 @@ const title="If One Day I Became a Mother"
 const num=i=>String(i).padStart(2,'0')
 const languageLink=()=>`<a class="language" href="${(english?'./':'en.html')+location.hash}" lang="${english?'zh-CN':'en'}" hreflang="${english?'zh-CN':'en'}">${english?'中文':'English'}</a>`
 function home(){
- app.innerHTML=`<section class="cover">${languageLink()}
+ app.innerHTML=`<section class="cover rendered">${languageLink()}
  <a class="stroll-entry" href="#walk">${icon("house")} Explore in 3D</a>
  <h1>If One Day<br>I Became a <span>Mother</span></h1>
  <p class="tag">One mother’s story, many mothers’ voices</p>
@@ -67,11 +67,6 @@ function hud(){
  return `<div class="navstrip"><div><a href="#home" aria-label="Cover">${icon('house')}</a>${zone!=='town'?`<button onclick="go('town')">Town</button>`:`<button onclick="go('game')">Story</button>`}<button onclick="profile()">Journal</button></div><div><button onclick="profile()" aria-label="Personal coins"><i class="coin"></i> <span id="money">${g.coins}</span></button><button onclick="record()">${icon('key')} ${g.done.length}/9</button><button id="audio" onclick="audio()" aria-label="Toggle sound">${icon(g.sound?'sound':'mute')}</button><button aria-label="Help and settings" onclick="settings()">${icon('info')}</button>${languageLink()}</div></div>`
 }
 function updateHud(){if($('#money'))$('#money').textContent=g.coins}
-function scene(img,content,cls=''){
- app.innerHTML=`<div class="world ${cls}" style="--bg:url('media/${img}.webp')">${hud()}${content}<div id="tip" role="status" hidden></div></div>`
- showStage(zone==='game'?(g.sold<3?'store':'chapter'+chapter()):zone)
- exploreShortcut(zone)
-}
 function replay(){window.restartTake?.();ring()}
 function audio(){g.sound=!g.sound;save();$('#audio').innerHTML=icon(g.sound?'sound':'mute');if(zone==='wish')wishSound(local.id);else ring()}
 function settings(){
@@ -111,7 +106,7 @@ function lines(){
  else if(g.done.length>i)out=speech('Key '+num(i+1)+' ·',icon('key')+' '+keys[i],s[2+g.done[i]][2],row(btn(i===8?'See the ending':'Next chapter','advance()'),btn('View family tasks','record()','leaf')))
  else if(g.choice!==null)out=speech('Off-screen action · '+keys[i],'Do something for your mom',s[g.choice+2][1],row(btn('I did it','finish()'),btn('Later · Go to town',`go('town')`,'leaf'),btn('Choose again','pick(null)','rust')))
  else out=speech('Chapter '+num(i+1)+' · Zhou Xiaoli',s[0],narr(),row(...s.slice(2).map((a,j)=>btn(a[0],`pick(${j})`,j?'leaf':''))))
- $('#script').innerHTML=out; if(i<9&&g.done.length>i)$('#script .buttons').insertAdjacentHTML('beforeend',btn(tr('写进日记','Write a diary entry'),`go('diary/s${i}')`,'rust')); window.restartTake?.()
+ $('#script').innerHTML=out; if(i<9&&g.done.length>i)$('#script .buttons').insertAdjacentHTML('beforeend',btn(tr('写进日记','Write a diary entry'),`go('diary/s${i}')`,'rust'))
 }
 function pick(i){g.choice=i;save();lines();ring()}
 function finish(){
@@ -121,9 +116,11 @@ function finish(){
 function advance(){if(g.done.length>g.page){g.page++;save();render()}}
 function go(target){if(target==='town' && !classicMode)target='walk';if(location.hash==='#'+target)render();else location.hash=target}
 function render(){
- stopStroll(); stopStage();closeBook()
+ const [name,method,id]=location.hash.slice(1).split('/')
+ const nextStage=['wishes','wish','actions','game'].includes(name)||(name!=='town'&&Object.hasOwn(places,name))
+ stopStroll();stopStage(nextStage);closeBook()
  clearInterval(timer);cancelAnimationFrame(currentFrame);if(note.open)note.close()
- let [name,method,id]=location.hash.slice(1).split('/');zone=name;local={}
+ zone=name;local={}
  if(activityReturn?.id!==location.hash.slice(1))activityReturn=null
  if(name==='town')classicMode=true
  if(name==='walk'||!name||name==='home')classicMode=false

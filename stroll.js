@@ -233,7 +233,7 @@ async function stroll(id=''){
   el.querySelector('.lane-bottom').hidden=el.querySelector('#camera').hidden=true
  }
  try{
-  const module=await loadWorld()
+  const module=worldModule||await loadWorld()
   if(!el.isConnected)return
   const initial=streetSpawn;streetSpawn=null
   const restore=lastVisit?.id===id&&!initial?lastVisit:null
