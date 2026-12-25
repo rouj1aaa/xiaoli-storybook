@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>转移游戏存档 · 如果有一天，我成为了母亲</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f7f3e7;color:#28261f;font:1rem/1.65 system-ui,sans-serif}
+  main{max-width:36em;margin:auto;padding:2rem 1.25rem}
+  h1,h2{line-height:1.25}
+  section{background:#fffdf7;border:1px solid #d5cdb9;border-radius:.9rem;padding:1.1rem;margin:1rem 0}
+  button{font:inherit;cursor:pointer;border:0;border-radius:.4rem;color:white;background:#325b48;padding:.55rem .8rem;margin:.2rem .2rem .2rem 0}
+  button:disabled{opacity:.45;cursor:default}
+  textarea{display:block;width:100%;min-height:6rem;margin:.6rem 0;padding:.5rem;border:1px solid #9a9385;border-radius:.4rem;background:white;font-size:1rem}
+  a{color:#234a39}
+  output{display:block;font-weight:bold}
+</style>
+<main>
+  <a href="./?v=9#wishes">返回愿望清单</a>
+  <h1>转移游戏存档</h1>
+  <p>先在微信打开本页，复制存档码。再用 Safari 或 Chrome 打开同一页，粘贴并导入。操作时请关闭目标浏览器里正在玩的游戏标签页。</p>
+  <p>存档码包含愿望、金币和剧情等游戏进度。日记正文、照片和视频可通过日记里的「备份日记」另行转移。请只把存档码发给自己。</p>
+  <section>
+    <h2>复制当前存档</h2>
+    <p id="current"></p>
+    <button id="export" type="button" disabled>生成存档码</button>
+    <div id="export-area" hidden>
+      <label for="export-code">当前存档码</label>
+      <textarea id="export-code" readonly spellcheck="false"></textarea>
+      <button id="copy" type="button">复制存档码</button>
+    </div>
+    <output id="export-status" aria-live="polite"></output>
+  </section>
+  <section>
+    <h2>导入存档</h2>
+    <label for="import-code">粘贴微信里的存档码</label>
+    <textarea id="import-code" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+    <button id="review" type="button">预览存档</button>
+    <button id="restore" type="button" disabled>确认导入</button>
+    <output id="import-status" aria-live="polite"></output>
+  </section>
+</main>
+<script>
+  const saveKey = 'zhou.little.town.v2';
+  const backupKey = saveKey + '.before-transfer';
+  const byId = (id) => document.getElementById(id);
+  const exportStatus = byId('export-status');
+  const importStatus = byId('import-status');
+  const importCode = byId('import-code');
+  const restoreButton = byId('restore');
+  const isCount = (value) => Number.isSafeInteger(value) && value >= 0;
+  function validGame(game) {
+    if (!game || Object.getPrototypeOf(game) !== Object.prototype) return false;
+    const arrays = ['done', 'real', 'closet', 'milestones', 'wishes', 'supplies', 'plants', 'flowers', 'fish', 'cakes', 'friends', 'pictures', 'items', 'staff', 'ach'];
+    return isCount(game.coins) && isCount(game.page) && game.page <= 9
+      && arrays.every((key) => Array.isArray(game[key]))
+      && game.wishes.every((index) => isCount(index) && index < 8)
+      && new Set(game.wishes).size === game.wishes.length
+      && !Object.keys(game).some((key) => ['__proto__', 'constructor', 'prototype'].includes(key));
+  }
+  function readCurrent() {
+    const raw = localStorage.getItem(saveKey);
+    return raw === null ? null : JSON.parse(raw);
+  }
+  function describe(game) {
+    return '已购买 ' + game.wishes.length + '／8 个愿望，剩余 ' + game.coins.toLocaleString('zh-CN') + ' 金币。';
+  }
+  function showCurrent() {
+    try {
+      const current = readCurrent();
+      const valid = validGame(current);
+      byId('current').textContent = valid ? describe(current) : '此浏览器没有可导出的游戏存档。';
+      byId('export').disabled = !valid;
+    } catch {
+      byId('current').textContent = '无法读取此浏览器的游戏存档。';
+    }
+  }
+  byId('export').onclick = () => {
+    try {
+      const game = readCurrent();
+      if (!validGame(game)) throw new Error('Invalid save');
+      byId('export-code').value = JSON.stringify({ type: 'xiaoli-storybook', version: 1, game });
+      byId('export-area').hidden = false;
+      exportStatus.textContent = '请复制整段存档码。';
+    } catch {
+      exportStatus.textContent = '导出失败，请确认这个浏览器里有游戏进度。';
+    }
+  };
+  byId('copy').onclick = async () => {
+    const code = byId('export-code');
+    try {
+      await navigator.clipboard.writeText(code.value);
+      exportStatus.textContent = '已复制。请把存档码发给自己，再到目标浏览器粘贴。';
+    } catch {
+      code.focus();
+      code.select();
+      exportStatus.textContent = '请长按存档码，选择全选并复制。';
+    }
+  };
+  let reviewed = null;
+  importCode.oninput = () => {
+    reviewed = null;
+    restoreButton.disabled = true;
+    importStatus.textContent = '';
+  };
+  byId('review').onclick = () => {
+    try {
+      const code = importCode.value.trim();
+      const data = JSON.parse(code);
+      if (data.type !== 'xiaoli-storybook' || data.version !== 1 || !validGame(data.game)) throw new Error('Invalid code');
+      reviewed = { code, game: data.game };
+      restoreButton.disabled = false;
+      importStatus.textContent = '待导入的存档：' + describe(data.game);
+    } catch {
+      reviewed = null;
+      restoreButton.disabled = true;
+      importStatus.textContent = '存档码无效，请从微信重新复制完整内容。';
+    }
+  };
+  restoreButton.onclick = () => {
+    if (!reviewed || reviewed.code !== importCode.value.trim()) return;
+    try {
+      const old = localStorage.getItem(saveKey);
+      if (old !== null) {
+        if (!confirm('导入将把这个浏览器的游戏进度换成预览的进度。原存档会在本机保留一份副本。继续吗？')) return;
+        localStorage.setItem(backupKey, old);
+      }
+      const next = JSON.stringify(reviewed.game);
+      localStorage.setItem(saveKey, next);
+      if (localStorage.getItem(saveKey) !== next) throw new Error('Save mismatch');
+      importStatus.textContent = '导入成功。' + describe(reviewed.game) + '现在可以返回愿望清单。';
+      restoreButton.disabled = true;
+      showCurrent();
+    } catch {
+      importStatus.textContent = '写入失败，请检查浏览器是否允许网站存储。';
+    }
+  };
+  showCurrent();
+</script>
+</html>
